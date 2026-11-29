@@ -485,7 +485,7 @@
   },
   "avisosLogPresencasAtivos": {
     "120363431015298692@g.us": {
-      "periodo": "2026-11-22|2026-12-05",
+      "periodo": "2026-11-29|2026-12-05",
       "membros": [
         {
           "id": "10",
@@ -545,7 +545,7 @@
         {
           "id": "37",
           "nome": "Bia Cheiras",
-          "presencas": 2
+          "presencas": 0
         },
         {
           "id": "38",
@@ -593,5 +593,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-11-29T21:43:30.636Z"
+  "atualizadoEm": "2026-11-29T23:59:00.715Z"
 }
