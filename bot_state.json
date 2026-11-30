@@ -475,6 +475,12 @@
       "271145848844393@lid": 2
     }
   },
+  "jogosReality": {},
+  "advertenciasLinguagemPorGrupo": {
+    "120363425836341778@g.us": {
+      "61813504876588@lid": 1
+    }
+  },
   "comandosPersonalizados": [],
   "noticiasSiteMonitoradas": {
     "120363410047915095@g.us": [],
@@ -594,5 +600,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-11-30T11:36:03.422Z"
+  "atualizadoEm": "2026-11-30T13:35:58.043Z"
 }
