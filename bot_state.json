@@ -486,6 +486,10 @@
         {
           "jid": "61813504876588@lid",
           "nome": "."
+        },
+        {
+          "jid": "212601116061719@lid",
+          "nome": "Gabriel Santana"
         }
       ],
       "eliminados": [],
@@ -628,5 +632,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-11-30T14:05:35.599Z"
+  "atualizadoEm": "2026-11-30T14:05:36.987Z"
 }
