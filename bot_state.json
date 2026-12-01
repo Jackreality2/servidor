@@ -586,6 +586,19 @@
     }
   },
   "alugueisAtivosPorGrupo": {},
+  "gruposBloqueadosEnvioPainel": {
+    "120363425836341778@g.us": true,
+    "120363410006944850@g.us": true,
+    "120363411452432151@g.us": true,
+    "120363410998914953@g.us": true,
+    "120363256594010356@g.us": true,
+    "120363413576100650@g.us": true,
+    "120363412114406615@g.us": true,
+    "120363415154747975@g.us": true,
+    "120363410549823669@g.us": true,
+    "120363431015298692@g.us": true,
+    "120363409413767461@g.us": true
+  },
   "poderesLoja": {
     "mutar": 1,
     "roubar": 0,
@@ -595,5 +608,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-01T16:43:00.304Z"
+  "atualizadoEm": "2026-12-01T17:24:02.562Z"
 }
