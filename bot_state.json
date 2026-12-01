@@ -475,29 +475,7 @@
       "271145848844393@lid": 2
     }
   },
-  "jogosReality": {
-    "120363412114406615@g.us": {
-      "status": "inscricoes",
-      "jogadores": [
-        {
-          "jid": "61813504876588@lid",
-          "nome": "."
-        },
-        {
-          "jid": "129819866038325@lid",
-          "nome": ".."
-        }
-      ],
-      "quantidadeAlvo": 5,
-      "eliminados": [],
-      "rodada": 0,
-      "lider": null,
-      "votos": {},
-      "candidatos": [],
-      "terminaEm": null,
-      "vencedor": null
-    }
-  },
+  "jogosReality": {},
   "comandosPersonalizados": [],
   "noticiasSiteMonitoradas": {
     "120363410047915095@g.us": [],
@@ -630,5 +608,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-01T17:40:16.078Z"
+  "atualizadoEm": "2026-12-01T17:46:28.066Z"
 }
