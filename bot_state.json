@@ -44,7 +44,7 @@
       "fechado": false,
       "aberto": false,
       "executado": false,
-      "ultimoFechamento": "03/12",
+      "ultimoFechamento": "04/12",
       "ultimaAbertura": "03/12"
     }
   ],
@@ -328,14 +328,7 @@
       "232641618047193@lid": 42
     }
   },
-  "recompensasDiarias": {
-    "120363412114406615@g.us": {
-      "61813504876588@lid": 1796227047720,
-      "121462094598271@lid": 1796227075663,
-      "269526730014797@lid": 1796251882546,
-      "232641618047193@lid": 1796251915912
-    }
-  },
+  "recompensasDiarias": {},
   "sorteiosAtivosPorGrupo": {
     "120363410006944850@g.us": false,
     "120363410047915095@g.us": false,
@@ -617,5 +610,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-03T15:44:18.517Z"
+  "atualizadoEm": "2026-12-04T03:00:01.942Z"
 }
