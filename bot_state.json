@@ -505,7 +505,9 @@
       ],
       "rodada": 3,
       "lider": "61813504876588@lid",
-      "votos": {},
+      "votos": {
+        "61813504876588@lid": "212601116061719@lid"
+      },
       "candidatos": [],
       "terminaEm": 1796487828797,
       "vencedor": null
@@ -643,5 +645,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-05T16:22:48.949Z"
+  "atualizadoEm": "2026-12-05T16:23:25.182Z"
 }
