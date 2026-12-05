@@ -492,23 +492,21 @@
         {
           "jid": "212601116061719@lid",
           "nome": "Gabriel Santana"
-        },
-        {
-          "jid": "269526730014797@lid",
-          "nome": "Gabriel"
         }
       ],
       "quantidadeAlvo": 4,
-      "eliminados": [],
-      "rodada": 1,
-      "lider": "121462094598271@lid",
-      "votos": {
-        "61813504876588@lid": "269526730014797@lid",
-        "212601116061719@lid": "269526730014797@lid",
-        "121462094598271@lid": "61813504876588@lid"
-      },
+      "eliminados": [
+        {
+          "jid": "269526730014797@lid",
+          "nome": "Gabriel",
+          "rodada": 1
+        }
+      ],
+      "rodada": 2,
+      "lider": "61813504876588@lid",
+      "votos": {},
       "candidatos": [],
-      "terminaEm": 1796487572687,
+      "terminaEm": 1796487640594,
       "vencedor": null
     }
   },
@@ -644,5 +642,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-05T16:19:32.163Z"
+  "atualizadoEm": "2026-12-05T16:19:41.088Z"
 }
