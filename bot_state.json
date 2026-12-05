@@ -480,7 +480,12 @@
   "jogosReality": {
     "120363412114406615@g.us": {
       "status": "inscricoes",
-      "jogadores": [],
+      "jogadores": [
+        {
+          "jid": "61813504876588@lid",
+          "nome": "."
+        }
+      ],
       "quantidadeAlvo": 4,
       "eliminados": [],
       "rodada": 0,
@@ -623,5 +628,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-05T16:17:49.359Z"
+  "atualizadoEm": "2026-12-05T16:18:04.966Z"
 }
