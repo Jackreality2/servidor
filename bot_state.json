@@ -479,15 +479,11 @@
   },
   "jogosReality": {
     "120363412114406615@g.us": {
-      "status": "votacao",
+      "status": "finalizado",
       "jogadores": [
         {
           "jid": "61813504876588@lid",
           "nome": "."
-        },
-        {
-          "jid": "212601116061719@lid",
-          "nome": "Gabriel Santana"
         }
       ],
       "quantidadeAlvo": 4,
@@ -501,16 +497,19 @@
           "jid": "121462094598271@lid",
           "nome": "𝕲𝖚𝖘𝖙𝖆𝖛𝖔",
           "rodada": 2
+        },
+        {
+          "jid": "212601116061719@lid",
+          "nome": "Gabriel Santana",
+          "rodada": 3
         }
       ],
       "rodada": 3,
-      "lider": "61813504876588@lid",
-      "votos": {
-        "61813504876588@lid": "212601116061719@lid"
-      },
+      "lider": null,
+      "votos": {},
       "candidatos": [],
-      "terminaEm": 1796487828797,
-      "vencedor": null
+      "terminaEm": null,
+      "vencedor": "61813504876588@lid"
     }
   },
   "comandosPersonalizados": [],
@@ -645,5 +644,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-05T16:23:25.182Z"
+  "atualizadoEm": "2026-12-05T16:23:56.203Z"
 }
