@@ -488,6 +488,10 @@
         {
           "jid": "121462094598271@lid",
           "nome": "𝕲𝖚𝖘𝖙𝖆𝖛𝖔"
+        },
+        {
+          "jid": "212601116061719@lid",
+          "nome": "Gabriel Santana"
         }
       ],
       "quantidadeAlvo": 4,
@@ -632,5 +636,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-05T16:18:06.917Z"
+  "atualizadoEm": "2026-12-05T16:18:08.839Z"
 }
