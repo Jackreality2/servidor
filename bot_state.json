@@ -44,7 +44,7 @@
       "fechado": false,
       "aberto": false,
       "executado": false,
-      "ultimoFechamento": "05/12",
+      "ultimoFechamento": "06/12",
       "ultimaAbertura": "05/12"
     }
   ],
@@ -486,7 +486,6 @@
           "nome": "."
         }
       ],
-      "quantidadeAlvo": 4,
       "eliminados": [
         {
           "jid": "269526730014797@lid",
@@ -504,6 +503,7 @@
           "rodada": 3
         }
       ],
+      "quantidadeAlvo": 4,
       "rodada": 3,
       "lider": null,
       "votos": {},
@@ -644,5 +644,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-05T16:23:56.203Z"
+  "atualizadoEm": "2026-12-06T03:00:02.834Z"
 }
