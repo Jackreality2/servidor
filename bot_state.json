@@ -524,7 +524,7 @@
   },
   "avisosLogPresencasAtivos": {
     "120363431015298692@g.us": {
-      "periodo": "2026-11-29|2026-12-12",
+      "periodo": "2026-12-06|2026-12-12",
       "membros": [
         {
           "id": "10",
@@ -645,5 +645,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-07T04:42:00.815Z"
+  "atualizadoEm": "2026-12-07T04:42:02.897Z"
 }
