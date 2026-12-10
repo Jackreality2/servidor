@@ -518,11 +518,9 @@
   },
   "comandosPersonalizados": [],
   "noticiasSiteMonitoradas": {
-    "120363410047915095@g.us": [],
     "120363412114406615@g.us": []
   },
   "locutoresSiteMonitorados": {
-    "120363410047915095@g.us": "[\"VITAMINA\",\"DJ UFCSP\",\"24 Horas no Ar\"]",
     "120363412114406615@g.us": "[\"VITAMINA\",\"DJ UFCSP\",\"24 Horas no Ar\"]"
   },
   "avisosLogPresencasAtivos": {
@@ -648,5 +646,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-10T09:00:00.935Z"
+  "atualizadoEm": "2026-12-10T09:54:38.314Z"
 }
