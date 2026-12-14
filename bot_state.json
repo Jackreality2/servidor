@@ -332,11 +332,7 @@
       "61813504876588@lid": 44
     }
   },
-  "recompensasDiarias": {
-    "120363412114406615@g.us": {
-      "232641618047193@lid": 1797112318772
-    }
-  },
+  "recompensasDiarias": {},
   "sorteiosAtivosPorGrupo": {
     "120363410006944850@g.us": false,
     "120363410047915095@g.us": false,
@@ -531,7 +527,7 @@
   },
   "avisosLogPresencasAtivos": {
     "120363431015298692@g.us": {
-      "periodo": "2026-12-06|2026-12-19",
+      "periodo": "2026-12-13|2026-12-19",
       "membros": [
         {
           "id": "10",
@@ -652,5 +648,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-13T09:00:01.337Z"
+  "atualizadoEm": "2026-12-14T00:00:01.253Z"
 }
