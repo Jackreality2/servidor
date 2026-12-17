@@ -614,7 +614,9 @@
   "textosAberturaPorGrupo": {
     "120363425836341778@g.us": "*Grupo aberto para iniciar atividades* _Muito obrigado por aguardar_"
   },
-  "textosFechamentoPorGrupo": {},
+  "textosFechamentoPorGrupo": {
+    "120363425836341778@g.us": "*O grupo foi fechado para encerramento das atividades* _Obrigado por aguardar_"
+  },
   "grupoLocalOcorrencias": "120363409413767461@g.us",
   "gruposOcorrenciaAtivos": {
     "120363410006944850@g.us": true,
@@ -654,5 +656,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-17T04:04:44.978Z"
+  "atualizadoEm": "2026-12-17T04:05:22.836Z"
 }
