@@ -611,7 +611,9 @@
       ]
     }
   },
-  "textosAberturaPorGrupo": {},
+  "textosAberturaPorGrupo": {
+    "120363425836341778@g.us": "*Grupo aberto para iniciar atividades* _Muito obrigado por aguardar_"
+  },
   "textosFechamentoPorGrupo": {},
   "grupoLocalOcorrencias": "120363409413767461@g.us",
   "gruposOcorrenciaAtivos": {
@@ -652,5 +654,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-17T03:00:01.458Z"
+  "atualizadoEm": "2026-12-17T04:04:44.978Z"
 }
