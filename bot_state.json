@@ -46,7 +46,7 @@
       "aberto": false,
       "executado": false,
       "ultimoFechamento": "18/12",
-      "ultimaAbertura": "17/12"
+      "ultimaAbertura": "18/12"
     }
   ],
   "eventosProgramados": [
@@ -652,5 +652,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-18T03:00:02.019Z"
+  "atualizadoEm": "2026-12-18T09:00:01.730Z"
 }
