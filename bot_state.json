@@ -21,7 +21,7 @@
     "10": "120363410998914953@g.us"
   },
   "triagensAtivasPorCodigo": {
-    "10": true
+    "10": false
   },
   "agendamentos": [
     {
@@ -665,5 +665,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-28T13:21:10.806Z"
+  "atualizadoEm": "2026-12-28T13:31:20.425Z"
 }
