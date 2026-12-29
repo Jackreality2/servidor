@@ -47,7 +47,7 @@
       "fechado": false,
       "aberto": false,
       "executado": false,
-      "ultimoFechamento": "28/12",
+      "ultimoFechamento": "29/12",
       "ultimaAbertura": "28/12"
     }
   ],
@@ -665,5 +665,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-29T00:16:00.326Z"
+  "atualizadoEm": "2026-12-29T03:00:00.901Z"
 }
