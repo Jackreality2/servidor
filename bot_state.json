@@ -338,11 +338,7 @@
       "120994245144695@lid": 49
     }
   },
-  "recompensasDiarias": {
-    "120363412114406615@g.us": {
-      "232641618047193@lid": 1798622409378
-    }
-  },
+  "recompensasDiarias": {},
   "sorteiosAtivosPorGrupo": {
     "120363410006944850@g.us": false,
     "120363410047915095@g.us": false,
@@ -530,11 +526,9 @@
   },
   "comandosPersonalizados": [],
   "noticiasSiteMonitoradas": {
-    "120363412114406615@g.us": [],
     "120363410047915095@g.us": []
   },
   "locutoresSiteMonitorados": {
-    "120363412114406615@g.us": "[\"VITAMINA\",\"DJ UFCSP\",\"24 Horas no Ar\"]",
     "120363410047915095@g.us": "[\"VITAMINA\",\"DJ UFCSP\",\"24 Horas no Ar\"]"
   },
   "avisosLogPresencasAtivos": {
@@ -667,5 +661,5 @@
     "abracar": 1,
     "curar": 2
   },
-  "atualizadoEm": "2026-12-31T09:00:01.179Z"
+  "atualizadoEm": "2026-12-31T19:56:28.263Z"
 }
